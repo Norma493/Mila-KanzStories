@@ -1,0 +1,201 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mila &amp; Kanz Stories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&family=Noto+Naskh+Arabic:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/icons.css">
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <a class="skip" href="#main" data-t="skip">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="wordmark" href="#home" data-t="brand">Mila &amp; Kanz Stories</a>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span><span data-t="nav.menu">Menu</span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#home" data-t="nav.home">Home</a>
+        <a href="#about" data-t="nav.about">About Me</a>
+        <a href="#stories" data-t="nav.stories">Our Stories</a>
+        <a href="#values" data-t="nav.values">Our Values</a>
+        <a href="#reviews" data-t="nav.reviews">Reviews</a>
+        <a href="#orders" data-t="nav.orders">Orders &amp; Prices</a>
+      </nav>
+      <div class="tools">
+        <div class="lang" role="group" aria-label="Language / اللغة">
+          <button type="button" data-lang="en" lang="en">EN</button><span aria-hidden="true">|</span><button type="button" data-lang="ar" lang="ar">العربية</button>
+        </div>
+        <a class="ico-link" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook"><span class="ico ico-facebook" aria-hidden="true"></span></a>
+        <a class="ico-link" data-social="instagram" target="_blank" rel="noopener" aria-label="Instagram"><span class="ico ico-instagram" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Welcome -->
+    <section class="hero" id="home">
+      <img class="wash w1" src="images/wash-peach.webp" alt="">
+      <img class="wash w2" src="images/wash-sage.webp" alt="">
+      <div class="wrap hero-grid">
+        <h1 data-t="tagline">Every little story begins with a big love.</h1>
+        <figure class="plate">
+          <div class="plate-mat">
+            <picture>
+              <source media="(max-width: 600px)" srcset="images/hero-grandma-norma-small.webp 720w, images/hero-grandma-norma.webp 1300w" sizes="92vw">
+              <img src="images/hero-grandma-norma.webp" width="1300" height="1262" fetchpriority="high" data-alt="heroAlt" alt="Grandma Norma with Mila and Kanz">
+            </picture>
+          </div>
+          <figcaption data-t="heroCaption">Grandma Norma with Mila and Kanz</figcaption>
+          <svg class="butterfly b1" viewBox="0 0 60 48" aria-hidden="true"><use href="#butterfly"/></svg>
+          <svg class="sprig s1" viewBox="0 0 120 160" aria-hidden="true"><use href="#sprig"/></svg>
+        </figure>
+        <div class="hero-copy">
+          <p data-t="heroText"></p>
+          <div class="actions">
+            <a class="btn" href="#stories" data-t="heroStories">Discover Our Stories</a>
+            <a class="btn ghost" href="#about" data-t="heroMeet">Meet Grandma Norma</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <article class="letter">
+          <svg class="sprig s2" viewBox="0 0 120 160" aria-hidden="true"><use href="#sprig"/></svg>
+          <h2 data-t="aboutTitle"></h2>
+          <div class="letter-body" id="aboutBody"></div>
+          <p class="signature" data-t="signature"></p>
+        </article>
+      </div>
+    </section>
+
+    <div class="thread" aria-hidden="true"><svg viewBox="0 0 400 90"><path d="M20 12 C110 90 190 -10 250 44 S350 76 362 46"/><use href="#butterfly" x="346" y="14" width="40" height="32"/></svg></div>
+
+    <!-- 3. Mila and Kanz -->
+    <section class="girls" id="inspirations">
+      <img class="wash w3" src="images/wash-pink.webp" alt="">
+      <div class="wrap girls-grid">
+        <figure class="girl g-mila"><img src="images/mila.webp" width="420" height="525" loading="lazy" data-alt="mila" alt="Mila"><figcaption data-t="mila">Mila</figcaption></figure>
+        <div class="girls-copy">
+          <h2 data-t="girlsTitle"></h2>
+          <div id="girlsBody"></div>
+        </div>
+        <figure class="girl g-kanz"><img src="images/kanz.webp" width="430" height="538" loading="lazy" data-alt="kanz" alt="Kanz"><figcaption data-t="kanz">Kanz</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 4. Books -->
+    <section class="stories" id="stories">
+      <div class="wrap">
+        <header class="head">
+          <h2 data-t="storiesTitle"></h2>
+          <p data-t="storiesIntro"></p>
+        </header>
+        <div class="shelf" id="shelf"></div>
+      </div>
+    </section>
+
+    <!-- 5. Values -->
+    <section class="values" id="values">
+      <div class="wrap">
+        <header class="head">
+          <h2 data-t="valuesTitle"></h2>
+          <p data-t="valuesIntro"></p>
+        </header>
+        <ul class="garden" id="garden"></ul>
+      </div>
+    </section>
+
+    <!-- 6. Reviews -->
+    <section class="reviews" id="reviews">
+      <div class="wrap">
+        <header class="head">
+          <h2 data-t="reviewsTitle"></h2>
+          <p id="reviewsNote" data-t="reviewsNote"></p>
+        </header>
+        <div class="notes" id="notes"></div>
+      </div>
+    </section>
+
+    <!-- 7. Orders -->
+    <section class="orders" id="orders">
+      <div class="wrap narrow">
+        <header class="head">
+          <h2 data-t="ordersTitle"></h2>
+          <p data-t="ordersIntro"></p>
+        </header>
+        <ul class="price-list" id="priceList"></ul>
+      </div>
+    </section>
+
+    <!-- 8. Follow -->
+    <section class="connect" id="connect">
+      <img class="wash w4" src="images/wash-pink.webp" alt="">
+      <img class="wash w5" src="images/wash-peach.webp" alt="">
+      <div class="wrap narrow">
+        <svg class="butterfly b2" viewBox="0 0 60 48" aria-hidden="true"><use href="#butterfly"/></svg>
+        <h2 data-t="connectTitle"></h2>
+        <p data-t="connectText"></p>
+        <div class="actions">
+          <a class="btn big" data-social="facebook" target="_blank" rel="noopener"><span class="ico ico-facebook" aria-hidden="true"></span><span data-t="followFacebook">Follow on Facebook</span></a>
+          <a class="btn big rose" data-social="instagram" target="_blank" rel="noopener"><span class="ico ico-instagram" aria-hidden="true"></span><span data-t="followInstagram">Follow on Instagram</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div>
+        <p class="wordmark" data-t="brand">Mila &amp; Kanz Stories</p>
+        <p class="foot-tag" data-t="tagline"></p>
+        <p data-t="footerText"></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#home" data-t="nav.home">Home</a>
+        <a href="#about" data-t="nav.aboutShort">About</a>
+        <a href="#stories" data-t="nav.storiesShort">Stories</a>
+        <a href="#reviews" data-t="nav.reviews">Reviews</a>
+        <a href="#orders" data-t="nav.ordersShort">Orders</a>
+      </nav>
+      <div class="foot-side">
+        <div class="foot-social">
+          <a data-social="facebook" target="_blank" rel="noopener"><span class="ico ico-facebook" aria-hidden="true"></span><span>Facebook</span></a>
+          <a data-social="instagram" target="_blank" rel="noopener"><span class="ico ico-instagram" aria-hidden="true"></span><span>Instagram</span></a>
+        </div>
+        <div class="lang" role="group" aria-label="Language / اللغة">
+          <button type="button" data-lang="en" lang="en">EN</button><span aria-hidden="true">|</span><button type="button" data-lang="ar" lang="ar">العربية</button>
+        </div>
+        <p data-t="copyright">© Mila &amp; Kanz Stories</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="book" aria-labelledby="bookTitle">
+    <button type="button" class="close" id="bookClose" data-t="nav.close">Close</button>
+    <div id="bookBody"></div>
+  </dialog>
+
+  <!-- drawings used on the page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="butterfly" viewBox="0 0 60 48">
+      <path fill="#e3a7a9" d="M29 22C22 4 6 0 4 9s8 18 25 15z"/><path fill="#f2c3a3" d="M29 25C14 24 8 34 13 40s15 0 16-15z"/>
+      <path fill="#e3a7a9" d="M31 22C38 4 54 0 56 9s-8 18-25 15z"/><path fill="#f2c3a3" d="M31 25c15-1 21 9 16 15s-15 0-16-15z"/>
+      <path fill="none" stroke="#5a4a42" stroke-width="1.6" stroke-linecap="round" d="M30 18v22M30 19c-2-6-5-9-8-10M30 19c2-6 5-9 8-10"/>
+    </symbol>
+    <symbol id="sprig" viewBox="0 0 120 160">
+      <path fill="none" stroke="#7f9a73" stroke-width="2" stroke-linecap="round" d="M52 156C58 112 50 76 70 24M57 105C40 92 34 78 32 62M58 78c16-8 28-20 32-34"/>
+      <g fill="#9fb592"><path d="M55 130c-20 2-30-8-34-20 18-2 30 5 34 20z"/><path d="M56 116c18-2 28-12 31-24-17 0-28 9-31 24z"/><path d="M44 84c-16 0-24-8-27-18 15-1 24 5 27 18z"/><path d="M60 62c-14-6-18-17-16-27 12 5 18 14 16 27z"/><path d="M74 66c14 2 24-4 28-14-14-3-23 2-28 14z"/></g>
+      <g fill="#e3a7a9"><circle cx="70" cy="14" r="7"/><circle cx="80" cy="22" r="7"/><circle cx="76" cy="33" r="7"/><circle cx="63" cy="32" r="7"/><circle cx="60" cy="21" r="7"/></g><circle cx="70" cy="24" r="5" fill="#f4d38d"/>
+      <g fill="#f2c3a3"><circle cx="32" cy="52" r="6"/><circle cx="39" cy="59" r="6"/><circle cx="32" cy="66" r="6"/><circle cx="25" cy="59" r="6"/></g><circle cx="32" cy="59" r="4" fill="#fbe7bd"/>
+      <circle cx="91" cy="40" r="6" fill="#e3a7a9"/><circle cx="98" cy="32" r="3.5" fill="#f2c3a3"/>
+    </symbol>
+  </svg>
+
+  <noscript><p style="padding:24px">Please enable JavaScript to see the full website. <a href="https://www.facebook.com/share/1FUv4vruns/">Facebook</a> · <a href="https://www.instagram.com/norma_jaber2/">Instagram</a></p></noscript>
+
+  <script src="content.js"></script>
+  <script src="assets/app.js"></script>
+
+</body></html>
